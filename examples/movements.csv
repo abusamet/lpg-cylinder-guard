@@ -1,0 +1,6 @@
+movement_id,date,customer_id,customer_name,phone,cylinder_id,type,gas_price,deposit_taken,deposit_refunded,delivery_charge,paid,receipt_no
+M-001,2026-12-01,C-01,Demo Customer One,01710000001,CYL-005,package,2100,1500,0,100,3700,R-1001
+M-002,2026-12-10,C-02,Demo Customer Two,01710000002,CYL-002,refill,2200,0,0,0,2000,
+M-003,2026-12-12,C-03,Demo Customer Three,01710000003,CYL-003,package,2100,500,0,0,2600,R-1003
+M-004,2026-12-12,C-03,Demo Customer Three,01710000003,CYL-003,empty_return,0,0,0,0,0,R-1003
+M-005,2026-08-01,C-04,Demo Customer Four,01710000004,CYL-006,package,1000,0,0,0,1000,R-1005

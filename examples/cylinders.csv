@@ -1,0 +1,7 @@
+cylinder_id,brand,size_kg,status,manufacture_date,retest_due_date,empty_weight_kg,gross_weight_kg,seal_ok,condition
+CYL-001,BrandA,12,full,2021-03-01,2026-02-01,14.2,26.1,yes,good
+CYL-002,BrandA,12,full,2022-06-01,2027-06-01,14.0,24.9,yes,good
+CYL-003,BrandB,12,full,2023-01-15,2028-01-15,13.8,25.8,no,good
+CYL-004,BrandA,12,empty,2020-09-01,2025-09-01,14.1,,yes,rusted base
+CYL-005,BrandB,12,with_customer,2022-11-01,2027-11-01,13.9,,yes,good
+CYL-006,BrandA,5.5,full,2024-02-01,,9.0,14.5,yes,good
