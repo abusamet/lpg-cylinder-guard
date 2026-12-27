@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <rect width="1200" height="360" fill="#0b1f3a"/>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L8 3L0 6z" fill="#d4af37"/></marker></defs>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle">
+    <rect x="40" y="70" width="230" height="90" rx="14" fill="#12325e" stroke="#2ec4a6"/>
+    <text x="155" y="108">cylinders.csv</text><text x="155" y="138" font-size="17" fill="#cfe3ff">retest · seal · weight</text>
+    <rect x="40" y="205" width="230" height="90" rx="14" fill="#12325e" stroke="#2ec4a6"/>
+    <text x="155" y="243">movements.csv</text><text x="155" y="273" font-size="17" fill="#cfe3ff">sales · returns · deposits</text>
+    <rect x="400" y="135" width="250" height="95" rx="14" fill="#12325e" stroke="#d4af37"/>
+    <text x="525" y="175">audit engine</text><text x="525" y="205" font-size="17" fill="#cfe3ff">safety + two balances</text>
+    <rect x="780" y="55" width="360" height="80" rx="14" fill="#12325e" stroke="#2ec4a6"/>
+    <text x="960" y="102">quarantine + chase list</text>
+    <rect x="780" y="160" width="360" height="80" rx="14" fill="#12325e" stroke="#2ec4a6"/>
+    <text x="960" y="207">text / JSON / CSV report</text>
+    <rect x="780" y="265" width="360" height="70" rx="14" fill="#12325e" stroke="#2ec4a6"/>
+    <text x="960" y="308">EN / BN message drafts</text>
+  </g>
+  <g stroke="#d4af37" stroke-width="3" marker-end="url(#a)">
+    <path d="M270 115 L395 160" fill="none"/><path d="M270 250 L395 205" fill="none"/>
+    <path d="M650 160 L775 100" fill="none"/><path d="M650 185 L775 195" fill="none"/>
+    <path d="M650 210 L775 295" fill="none"/>
+  </g>
+</svg>
