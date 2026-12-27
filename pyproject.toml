@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lpg-cylinder-guard"
+version = "0.1.0"
+description = "Offline LPG cylinder audit for Bangladeshi retailers: re-test and seal safety, underweight checks, empty holdings, deposits, receipts and money due."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "lpg", "cylinder", "deposit", "audit", "small-business"]
+dependencies = []
+
+[project.scripts]
+lpg-cylinder-guard = "lpg_cylinder_guard.cli:main"
+
+[tool.setuptools]
+packages = ["lpg_cylinder_guard"]
